@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Bloom - Discover New Skills and Creative Activities</title>
+    <link rel="stylesheet" href="src/styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <i class="fas fa-seedling" aria-hidden="true"></i>
+                <span class="logo-text">Skill Bloom</span>
+            </div>
+            
+            <ul class="nav-links" role="navigation">
+                <li><a href="#featured-courses">Featured Courses</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            
+            <div class="header-controls">
+                <!-- Language Selection -->
+                <select class="language-selector" aria-label="Select Language">
+                    <!-- Popular Languages -->
+                    <optgroup label="Popular Languages">
+                        <option value="en">English</option>
+                        <option value="es">Español (Spanish)</option>
+                        <option value="zh">普通话 (Mandarin Chinese)</option>
+                        <option value="hi">हिन्दी (Hindi)</option>
+                        <option value="ar">العربية (Arabic)</option>
+                        <option value="fr">Français (French)</option>
+                        <option value="ru">Русский (Russian)</option>
+                        <option value="pt">Português (Portuguese)</option>
+                        <option value="ja">日本語 (Japanese)</option>
+                        <option value="de">Deutsch (German)</option>
+                        <option value="ko">한국어 (Korean)</option>
+                        <option value="it">Italiano (Italian)</option>
+                        <option value="tr">Türkçe (Turkish)</option>
+                        <option value="vi">Tiếng Việt (Vietnamese)</option>
+                        <option value="th">ไทย (Thai)</option>
+                        <option value="pl">Polski (Polish)</option>
+                        <option value="nl">Nederlands (Dutch)</option>
+                        <option value="id">Bahasa Indonesia</option>
+                        <option value="sw">Kiswahili (Swahili)</option>
+                        <option value="ur">اردو (Urdu)</option>
+                    </optgroup>
+                    
+                    <!-- Asian Languages -->
+                    <optgroup label="Asian Languages">
+                        <option value="bn">বাংলা (Bengali)</option>
+                        <option value="mr">मराठी (Marathi)</option>
+                        <option value="te">తెలుగు (Telugu)</option>
+                        <option value="ta">தமிழ் (Tamil)</option>
+                        <option value="gu">ગુજરાતી (Gujarati)</option>
+                        <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+                        <option value="jv">Basa Jawa (Javanese)</option>
+                        <option value="su">Basa Sunda (Sundanese)</option>
+                        <option value="my">မြန်မာစာ (Burmese)</option>
+                        <option value="tl">Tagalog (Filipino)</option>
+                        <option value="ms">Bahasa Melayu (Malay)</option>
+                        <option value="km">ខ្មែរ (Khmer)</option>
+                        <option value="lo">ລາວ (Lao)</option>
+                        <option value="si">සිංහල (Sinhala)</option>
+                        <option value="ne">नेपाली (Nepali)</option>
+                        <option value="as">অসমীয়া (Assamese)</option>
+                        <option value="or">ଓଡ଼ିଆ (Odia)</option>
+                        <option value="mai">मैथिली (Maithili)</option>
+                        <option value="kok">कोंकणी (Konkani)</option>
+                        <option value="bo">བོད་སྐད་ (Tibetan)</option>
+                        <option value="hak">客家話 (Hakka Chinese)</option>
+                    </optgroup>
+                    
+                    <!-- European Languages -->
+                    <optgroup label="European Languages">
+                        <option value="uk">Українська (Ukrainian)</option>
+                        <option value="cs">Čeština (Czech)</option>
+                        <option value="hu">Magyar (Hungarian)</option>
+                        <option value="sv">Svenska (Swedish)</option>
+                        <option value="da">Dansk (Danish)</option>
+                        <option value="no">Norsk (Norwegian)</option>
+                        <option value="fi">Suomi (Finnish)</option>
+                        <option value="el">Ελληνικά (Greek)</option>
+                        <option value="ro">Română (Romanian)</option>
+                        <option value="hr">Hrvatski (Croatian)</option>
+                        <option value="sr">Српски (Serbian)</option>
+                        <option value="bs">Bosanski (Bosnian)</option>
+                        <option value="bg">Български (Bulgarian)</option>
+                        <option value="sk">Slovenčina (Slovak)</option>
+                        <option value="sl">Slovenščina (Slovenian)</option>
+                        <option value="mk">Македонски (Macedonian)</option>
+                        <option value="sq">Shqip (Albanian)</option>
+                        <option value="ca">Català (Catalan)</option>
+                        <option value="gl">Galego (Galician)</option>
+                        <option value="eu">Euskera (Basque)</option>
+                        <option value="ga">Gaeilge (Irish)</option>
+                        <option value="cy">Cymraeg (Welsh)</option>
+                        <option value="gd">Gàidhlig (Scots Gaelic)</option>
+                        <option value="is">Íslenska (Icelandic)</option>
+                        <option value="et">Eesti (Estonian)</option>
+                        <option value="lv">Latviešu (Latvian)</option>
+                        <option value="lt">Lietuvių (Lithuanian)</option>
+                        <option value="mt">Malti (Maltese)</option>
+                    </optgroup>
+                    
+                    <!-- African Languages -->
+                    <optgroup label="African Languages">
+                        <option value="yo">Yorùbá (Yoruba)</option>
+                        <option value="ig">Igbo</option>
+                        <option value="ha">Hausa</option>
+                        <option value="am">አማርኛ (Amharic)</option>
+                        <option value="om">Afaan Oromoo (Oromo)</option>
+                        <option value="ti">ትግርኛ (Tigrinya)</option>
+                        <option value="so">Soomaali (Somali)</option>
+                        <option value="zu">isiZulu (Zulu)</option>
+                        <option value="xh">isiXhosa (Xhosa)</option>
+                        <option value="sn">chiShona (Shona)</option>
+                        <option value="ny">Chichewa</option>
+                        <option value="rw">Ikinyarwanda</option>
+                        <option value="rn">Ikirundi (Kirundi)</option>
+                        <option value="mg">Malagasy</option>
+                        <option value="tw">Twi (Akan)</option>
+                        <option value="ee">Eʋegbe (Ewe)</option>
+                        <option value="luo">Dholuo (Luo)</option>
+                    </optgroup>
+                    
+                    <!-- Middle Eastern Languages -->
+                    <optgroup label="Middle Eastern Languages">
+                        <option value="fa">فارسی (Farsi/Persian)</option>
+                        <option value="prs">دری (Dari)</option>
+                        <option value="he">עברית (Hebrew)</option>
+                        <option value="ku">Kurdî (Kurdish)</option>
+                        <option value="ps">پښتو (Pashto)</option>
+                        <option value="uz">Oʻzbek (Uzbek)</option>
+                        <option value="kk">Қазақша (Kazakh)</option>
+                    </optgroup>
+                    
+                    <!-- American Languages -->
+                    <optgroup label="American Languages">
+                        <option value="qu">Runa Simi (Quechua)</option>
+                        <option value="ay">Aymar aru (Aymara)</option>
+                        <option value="ht">Kreyòl Ayisyen (Haitian Creole)</option>
+                    </optgroup>
+                    
+                    <!-- Pacific Languages -->
+                    <optgroup label="Pacific Languages">
+                        <option value="fj">Vosa Vakaviti (Fijian)</option>
+                        <option value="sm">Gagana Samoa (Samoan)</option>
+                        <option value="ceb">Binisaya (Cebuano)</option>
+                    </optgroup>
+                    
+                    <!-- Other Languages -->
+                    <optgroup label="Other Languages">
+                        <option value="hmn">Hmoob (Hmong)</option>
+                        <option value="bho">भोजपुरी (Bhojpuri)</option>
+                    </optgroup>
+                </select>
+                
+                <!-- Authentication Buttons -->
+                <div class="auth-controls" id="authControls">
+                    <button class="auth-btn login-btn" id="loginBtn" aria-label="Sign In">
+                        <i class="fas fa-sign-in-alt" aria-hidden="true"></i>
+                        <span>Sign In</span>
+                    </button>
+                    <button class="auth-btn signup-btn" id="signupBtn" aria-label="Sign Up">
+                        <i class="fas fa-user-plus" aria-hidden="true"></i>
+                        <span>Sign Up</span>
+                    </button>
+                </div>
+                
+                <!-- User Profile (hidden by default) -->
+                <div class="user-profile" id="userProfile" style="display: none;">
+                    <div class="user-info">
+                        <i class="fas fa-user-circle user-avatar" aria-hidden="true"></i>
+                        <span class="user-name" id="userName">Welcome, User!</span>
+                    </div>
+                    <button class="auth-btn logout-btn" id="logoutBtn" aria-label="Logout">
+                        <i class="fas fa-sign-out-alt" aria-hidden="true"></i>
+                        <span>Logout</span>
+                    </button>
+                </div>
+                
+                <!-- Accessibility Toggle -->
+                <button class="accessibility-toggle" id="accessibilityToggle" aria-label="Enable Voice Navigation Mode">
+                    <i class="fas fa-microphone" aria-hidden="true"></i>
+                    <span class="toggle-text">Voice Mode</span>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Open Mobile Menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Discover new skills and explore creative activities</h1>
+                    <p class="hero-description">
+                        Your easy-to-use digital hub for personal growth. Learn at your own pace with courses designed for busy homemakers and caregivers.
+                    </p>
+                    
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <div class="search-bar">
+                            <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                            <input 
+                                type="text" 
+                                id="courseSearch" 
+                                placeholder="Search courses..." 
+                                aria-label="Search for courses"
+                                class="search-input"
+                            >
+                            <button class="voice-search-btn" id="voiceSearchBtn" aria-label="Voice Search">
+                                <i class="fas fa-microphone" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <i class="fas fa-graduation-cap hero-icon" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Courses Section -->
+        <section class="featured-courses" id="featured-courses">
+            <div class="section-container">
+                <h2 class="section-title">Featured Courses</h2>
+                <p class="section-description">Discover popular courses that inspire creativity and personal growth</p>
+                
+                <div class="courses-grid">
+                    <!-- Digital Content Creation -->
+                    <div class="course-card" data-course="digital-content">
+                        <div class="course-image">
+                            <i class="fas fa-video course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Digital Content Creation</h3>
+                            <p class="course-description">Learn video editing, social media content, blogging, and digital storytelling to create engaging online content.</p>
+                            <button class="enroll-btn" data-course="digital-content">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Home-Based Service -->
+                    <div class="course-card" data-course="home-service">
+                        <div class="course-image">
+                            <i class="fas fa-home course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Home-Based Service</h3>
+                            <p class="course-description">Start your own home-based business with skills in cleaning, organizing, childcare, and household management services.</p>
+                            <button class="enroll-btn" data-course="home-service">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Administrative Skills -->
+                    <div class="course-card" data-course="admin-skills">
+                        <div class="course-image">
+                            <i class="fas fa-clipboard-list course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Administrative Skills</h3>
+                            <p class="course-description">Master office management, data entry, scheduling, and virtual assistant skills for remote work opportunities.</p>
+                            <button class="enroll-btn" data-course="admin-skills">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Creative Commerce -->
+                    <div class="course-card" data-course="creative-commerce">
+                        <div class="course-image">
+                            <i class="fas fa-paint-brush course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Creative Commerce</h3>
+                            <p class="course-description">Turn your creative skills into income through crafts, art, handmade products, and online marketplaces.</p>
+                            <button class="enroll-btn" data-course="creative-commerce">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Financial Independence -->
+                    <div class="course-card" data-course="financial-independence">
+                        <div class="course-image">
+                            <i class="fas fa-coins course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Financial Independence</h3>
+                            <p class="course-description">Learn investment basics, budgeting, savings strategies, and financial planning for long-term security.</p>
+                            <button class="enroll-btn" data-course="financial-independence">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Communication & Languages -->
+                    <div class="course-card" data-course="communication-languages">
+                        <div class="course-image">
+                            <i class="fas fa-comments course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Communication & Languages</h3>
+                            <p class="course-description">Improve speaking, writing, and language skills for better personal and professional communication.</p>
+                            <button class="enroll-btn" data-course="communication-languages">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Specialized Home Repair -->
+                    <div class="course-card" data-course="home-repair">
+                        <div class="course-image">
+                            <i class="fas fa-tools course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Specialized Home Repair</h3>
+                            <p class="course-description">Learn basic plumbing, electrical, carpentry, and maintenance skills for home improvement and repair services.</p>
+                            <button class="enroll-btn" data-course="home-repair">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Health & Wellness -->
+                    <div class="course-card" data-course="health-wellness">
+                        <div class="course-image">
+                            <i class="fas fa-heartbeat course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Health & Wellness</h3>
+                            <p class="course-description">Explore nutrition, fitness, mental health, and wellness coaching to help yourself and others live healthier lives.</p>
+                            <button class="enroll-btn" data-course="health-wellness">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Design & Environment -->
+                    <div class="course-card" data-course="design-environment">
+                        <div class="course-image">
+                            <i class="fas fa-leaf course-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3 class="course-title">Design & Environment</h3>
+                            <p class="course-description">Learn interior design, sustainable living, eco-friendly practices, and creating beautiful, environmentally conscious spaces.</p>
+                            <button class="enroll-btn" data-course="design-environment">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Roadmap Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <h2 class="section-title">Our Vision</h2>
+                <div class="roadmap-grid">
+                    <div class="roadmap-item">
+                        <i class="fas fa-globe roadmap-icon" aria-hidden="true"></i>
+                        <h3>Multilingual Content</h3>
+                        <p>Expanding to support multiple languages for global accessibility</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <i class="fas fa-microphone-alt roadmap-icon" aria-hidden="true"></i>
+                        <h3>Enhanced Voice Interaction</h3>
+                        <p>Advanced voice commands and natural language processing</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <i class="fas fa-play-circle roadmap-icon" aria-hidden="true"></i>
+                        <h3>Audio-Visual Content</h3>
+                        <p>Rich multimedia experiences with interactive video tutorials</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <i class="fas fa-comments roadmap-icon" aria-hidden="true"></i>
+                        <h3>Continuous Feedback</h3>
+                        <p>Real-time feedback system to improve learning experiences</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-seedling" aria-hidden="true"></i>
+                        <span>Skill Bloom</span>
+                    </div>
+                    <p class="footer-description">Empowering personal growth through accessible learning</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#featured-courses">Featured Courses</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope" aria-hidden="true"></i> info@skillbloom.com</p>
+                        <p><i class="fas fa-phone" aria-hidden="true"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Skill Bloom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Voice Navigation Overlay (for illiterate user mode) -->
+    <div class="voice-overlay" id="voiceOverlay" style="display: none;">
+        <div class="voice-content">
+            <div class="voice-indicator">
+                <i class="fas fa-microphone-alt voice-icon" aria-hidden="true"></i>
+                <p class="voice-status">Listening for commands...</p>
+            </div>
+            <div class="voice-commands">
+                <h3>Say one of these commands:</h3>
+                <ul>
+                    <li>"Courses" - View all courses</li>
+                    <li>"Search digital content" - Find content creation courses</li>
+                    <li>"Search finance" - Find financial courses</li>
+                    <li>"Search admin" - Find administrative courses</li>
+                    <li>"Enroll digital content" - Join content creation class</li>
+                    <li>"Enroll finance" - Join financial class</li>
+                    <li>"About" - Learn about us</li>
+                    <li>"Contact" - Get in touch</li>
+                    <li>"Exit voice mode" - Return to normal mode</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Authentication Modals -->
+    <!-- Sign In Modal -->
+    <div class="modal" id="signInModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Sign In to Skill Bloom</h2>
+                <button class="modal-close" id="signInClose">&times;</button>
+            </div>
+            <form class="auth-form" id="signInForm">
+                <div class="form-group">
+                    <label for="signInEmail">Email Address</label>
+                    <input type="email" id="signInEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signInPassword">Password</label>
+                    <input type="password" id="signInPassword" name="password" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign In</button>
+                <p class="auth-switch">
+                    Don't have an account? 
+                    <a href="#" id="switchToSignUp">Sign up here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div class="modal" id="signUpModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Join Skill Bloom</h2>
+                <button class="modal-close" id="signUpClose">&times;</button>
+            </div>
+            <form class="auth-form" id="signUpForm">
+                <div class="form-group">
+                    <label for="signUpName">Full Name</label>
+                    <input type="text" id="signUpName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signUpEmail">Email Address</label>
+                    <input type="email" id="signUpEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signUpPhone">Phone Number</label>
+                    <input type="tel" id="signUpPhone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="signUpPassword">Password</label>
+                    <input type="password" id="signUpPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signUpAge">Age Range</label>
+                    <select id="signUpAge" name="age" required>
+                        <option value="">Select Age Range</option>
+                        <option value="18-25">18-25</option>
+                        <option value="26-35">26-35</option>
+                        <option value="36-45">36-45</option>
+                        <option value="46-55">46-55</option>
+                        <option value="56+">56+</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="signUpLocation">Location</label>
+                    <input type="text" id="signUpLocation" name="location" placeholder="City, State" required>
+                </div>
+                <button type="submit" class="submit-btn">Create Account</button>
+                <p class="auth-switch">
+                    Already have an account? 
+                    <a href="#" id="switchToSignIn">Sign in here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Course Enrollment Modal -->
+    <div class="modal" id="enrollmentModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Course Enrollment</h2>
+                <button class="modal-close" id="enrollmentClose">&times;</button>
+            </div>
+            <div class="enrollment-info">
+                <h3 id="enrollmentCourseTitle">Course Title</h3>
+                <p id="enrollmentCourseDescription">Course description will appear here.</p>
+            </div>
+            <form class="enrollment-form" id="enrollmentForm">
+                <div class="form-group">
+                    <label for="enrollmentReason">Why are you interested in this course?</label>
+                    <textarea id="enrollmentReason" name="reason" rows="3" required 
+                              placeholder="Tell us what motivates you to take this course..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="enrollmentExperience">Previous Experience Level</label>
+                    <select id="enrollmentExperience" name="experience" required>
+                        <option value="">Select Experience Level</option>
+                        <option value="beginner">Complete Beginner</option>
+                        <option value="some">Some Experience</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="enrollmentGoals">What do you hope to achieve?</label>
+                    <textarea id="enrollmentGoals" name="goals" rows="3" required 
+                              placeholder="Describe your goals and expectations..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="enrollmentTime">How much time can you dedicate per week?</label>
+                    <select id="enrollmentTime" name="timeCommitment" required>
+                        <option value="">Select Time Commitment</option>
+                        <option value="1-2">1-2 hours per week</option>
+                        <option value="3-5">3-5 hours per week</option>
+                        <option value="6-10">6-10 hours per week</option>
+                        <option value="10+">More than 10 hours per week</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="enrollmentNotifications">
+                        <input type="checkbox" id="enrollmentNotifications" name="notifications" checked>
+                        I want to receive course updates and reminders
+                    </label>
+                </div>
+                <button type="submit" class="submit-btn">Enroll in Course</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="src/js/main.js"></script>
+</body>
+</html>
